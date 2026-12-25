@@ -4,9 +4,9 @@
 </h1>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/9t9WIiEDUWxiYRWDBz/giphy.gif"
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NTVkZWg0MWZ3amx6NDNydDMxenlwcjFxOHJwNnFxcmpzd2QxdThrcjZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif"
        width="600"
-       alt="Developer coding animation"/>
+       alt="Coding animation"/>
 </div>
 
 <p align="center">
