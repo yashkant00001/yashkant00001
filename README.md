@@ -1,5 +1,16 @@
 
 <div align="center">
+  <img src="./github-banner.png"
+       width="100%"
+       alt="Sharda Chandra Kiran - Developer Banner"/>
+</div>
+
+<br/>
+
+
+
+
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D1A,50:25205B,100:5265A8&height=220&section=header&text=SHARDA%20CHANDRA%20KIRAN&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Computer%20Science%20Engineering%20Student&descAlignY=60&descSize=16" width="100%"/>
 
