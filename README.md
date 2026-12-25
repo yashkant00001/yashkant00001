@@ -3,8 +3,10 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&duration=4000&pause=1000&color=F77B93&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Sharda;B.Tech+CSE+Student;Software+Developer+in+Progress;Exploring+AI+%26+Technology" alt="Typing SVG" />
 </h1>
 
- <div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="600" alt="Developer coding animation"/>
+<div align="center">
+  <img src="https://media.giphy.com/media/9t9WIiEDUWxiYRWDBz/giphy.gif"
+       width="600"
+       alt="Developer coding animation"/>
 </div>
 
 <p align="center">
