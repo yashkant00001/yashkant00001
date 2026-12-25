@@ -1,48 +1,60 @@
 
-<h1 align="center">Hi, I'm Sharda Chandra Kiran 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Computer Science Engineering Student | Developer
-</h3>
+# Sharda Chandra Kiran
 
-<p align="center">
-  <a href="https://github.com/yashkant00001">
-    <img src="https://komarev.com/ghpvc/?username=yashkant00001&style=flat-square&color=64748b" />
-  </a>
-</p>
+### Computer Science Engineering Student
+
+*Interested in Software Engineering, Backend Development & AI.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-yashkant00001-181717?style=flat&logo=github)](https://github.com/yashkant00001)
+
+</div>
 
 ---
 
-### About Me
+## About
 
-- 🎓 B.Tech Computer Science Engineering
-- 🏫 Central University of Jharkhand
+I'm a Computer Science Engineering student at the **Central University of Jharkhand**.
+
+I'm interested in understanding how software works, solving problems and building strong development skills.
+
+- 🎓 B.Tech in Computer Science Engineering
 - 💻 Interested in Software Development
-- 🐍 Learning Python and Data Structures & Algorithms
+- 🐍 Learning Python
+- 🧩 Practicing Data Structures & Algorithms
 - 🌐 Exploring Backend Development
 - 🧠 Interested in AI and Machine Learning
 
-### Tech Stack
+## Technologies & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
 </p>
 
-### Currently Learning
+## Currently Learning
 
-- Python
-- Data Structures & Algorithms
-- Backend Development
+| Area | Focus |
+|---|---|
+| Programming | Python |
+| Problem Solving | DSA |
+| Development | Backend |
+| Exploration | AI / ML |
 
-### GitHub Statistics
+## GitHub Statistics
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=yashkant00001&show_icons=true&theme=transparent&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashkant00001&layout=compact&theme=transparent&hide_border=true" />
-</p>
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=yashkant00001&show_icons=true&hide_border=true&theme=transparent" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashkant00001&layout=compact&hide_border=true&theme=transparent" />
+
+</div>
 
 ---
 
-<p align="center">
-  <i>Code. Learn. Build. Grow.</i>
-</p>
+<div align="center">
+
+*Learn continuously. Build meaningfully.*
+
+</div>
